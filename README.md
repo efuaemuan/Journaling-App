@@ -25,4 +25,8 @@ pip install -r requirements.txt
 
 Run app:
 
+
 python -m streamlit run app.py
+
+Video Presentation:
+https://youtu.be/vxwa_vfPWxA
